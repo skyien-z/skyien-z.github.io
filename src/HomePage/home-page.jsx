@@ -3,7 +3,7 @@ import TypingWord from '../TypingWord/typing-word';
 import { useState, useEffect } from 'react';
 import Confetti from 'react-confetti'
 
-const WORDS_TO_ANIMATE = ['poke at', 'like', 'weave', 'explain', 'dance with', 'borrow', 'tease', 'teach'];
+const WORDS_TO_ANIMATE = ['poke at', 'like', 'think about', 'dance with', 'borrow', 'tease', 'play with'];
 
 
 const confettiShape = (ctx) => {
@@ -48,7 +48,7 @@ function ColorfulConfettiWords({words}) {
 function BulletAboutProfile() {
     return (
         <div className='about-container'>
-            <img className='profile-img' alt='hello!' width={200} src={require('../resources/img/profile_pic.JPG')}></img>
+            <img className='profile-img' alt='hello!' src={require('../resources/img/profile_pic.JPG')}></img>
             <h1> Kylie Zhang </h1>
             <h2> BS in CS, UIUC. </h2>
             <h2> MS in CS, Princeton. </h2>

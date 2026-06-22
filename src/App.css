@@ -1,8 +1,8 @@
-nav {
+.header-bar {
   padding: 1rem 0;
 }
 
-ul {
+.header-bar ul {
   list-style: none;
   display: flex;
   justify-content: right;
@@ -13,7 +13,7 @@ ul {
   left: 50px;
 }
 
-li {
+.header-bar li {
   display: flex;
   justify-content: center;
   font-size: 16px;
@@ -21,11 +21,11 @@ li {
   min-height: 30px;
 }
 
-.last-link {
+.header-bar .last-link {
   margin-right: 50px;
 }
 
-li a {
+.header-bar li a {
   margin: 0rem 1rem;
   padding: 1rem;
   border-radius: 4px;

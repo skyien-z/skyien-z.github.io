@@ -10,7 +10,7 @@
     display: flex;
     align-items: center;
     flex-direction: column;
-    padding: 50px;
+    padding: 1rem;
     max-width: 1000px;
     margin: 0 auto;
     font-size: 18px;
@@ -22,8 +22,9 @@
 }
 
 .contact-png {
-    height: 500;
-    width: 500;
+    width: 400px;
+    max-width: 100%;
+    height: auto;
     object-fit: contain;
 }
 
@@ -35,11 +36,16 @@
 .header-container {
     font-size: 30px;
     font-weight: 400;
-    margin-right: 33%;
+    margin-right: 0;
 }
 
 .contact-links {
     margin: 10px 0px 0px;
+}
+
+.contact-links img {
+    width: 50px;
+    height: 50px;
 }
 
 @keyframes fade-in {
@@ -61,3 +67,13 @@
     color: #005abb;
     text-decoration: none;
   }
+
+@media (min-width: 48rem) {
+  .contact-page-container {
+    padding: 50px;
+  }
+
+  .header-container {
+    margin-right: 33%;
+  }
+}
