@@ -49,6 +49,11 @@
     margin-top: 50px;
 }
 
+.about-page-container .content-container h1 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
 @media (min-width: 48rem) {
     .about-page-container {
         flex-direction: row;

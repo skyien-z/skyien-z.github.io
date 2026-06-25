@@ -13,15 +13,17 @@
 .rec-page-container .about-container h1 {
     text-align: center;
     width: 100%;
+    font-size: 30px;
+    font-weight: 500;
 }
 
-.about-container p {
+.rec-page-container .about-container p {
     text-align: center;
     width: 100%;
     font-size: 18px;
 }
 
-.about-container {
+.rec-page-container .about-container {
     padding-right: 0;
     font-size: x-large;
     font-weight: 500;
@@ -36,9 +38,9 @@
     margin: 0px;
 }
 
-.content-container ul {
+.rec-page-container .content-container ul {
     list-style: disc;
-    display:inline;
+    display: block;
 }
 
 .rec-page-container .content-container li {
@@ -47,20 +49,17 @@
     font-size: 18px;
   }
 
-.content-container h2 {
+.rec-page-container .content-container h2 {
     margin-top: 10px;
+    font-size: 24px;
 }
 
-.content-container a {
+.rec-page-container .content-container a {
     margin: 0;
     padding: 0;
 }
 
-.rec-page-container .content-container {
-    margin-left: 0;
-}
-
-.content-container .inner-list {
+.rec-page-container .content-container .inner-list {
     list-style-type: circle;
 }
 
@@ -68,10 +67,15 @@
     margin-left: 1rem;
 }
 
+.rec-page-container .content-container {
+    margin-left: 0;
+}
+
 @media (min-width: 48rem) {
     .rec-page-container {
         flex-direction: row;
-        height: 80vh;
+        align-items: flex-start;
+        height: auto;
         padding: 0 50px;
     }
 
@@ -80,7 +84,15 @@
         padding-right: 100px;
     }
 
+    .rec-page-container .cake-png {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
     .rec-page-container .content-container {
+        flex: 2;
+        min-width: 0;
         margin-left: 50px;
     }
 

@@ -41,6 +41,12 @@
 
 .contact-links {
     margin: 10px 0px 0px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
 }
 
 .contact-links img {
