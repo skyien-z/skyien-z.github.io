@@ -1,9 +1,7 @@
-/* Reset some default styling */
 * {
   box-sizing: border-box;
 }
 
-/* Set up the main layout using flexbox */
 .homepage-container {
   display: flex;
   flex-direction: column;
@@ -14,14 +12,12 @@
   margin: 0 auto;
 }
 
-/* Style the about container on the left side */
-.about-container {
-  padding-right: 0;
+.homepage-container .about-container {
   text-align: center;
-  animation: fade-in 0.5s ease;
+  animation: home-fade-in 0.5s ease;
 }
 
-@keyframes fade-in {
+@keyframes home-fade-in {
   from {
     opacity: 0;
     transform: translateY(10px);
@@ -32,7 +28,7 @@
   }
 }
 
-.profile-img {
+.homepage-container .profile-img {
   border-radius: 50%;
   width: 200px;
   max-width: 100%;
@@ -43,19 +39,16 @@
   font-size: 30px;
   font-weight: 400;
   margin-bottom: 20px;
-  margin-right: 0;
 }
 
 .homepage-container .about-container h2 {
   font-size: 20px;
   margin-bottom: 10px;
-  margin-right: 0;
 }
 
-/* Style the content container on the right side */
-.content-container {
+.homepage-container .content-container {
   margin-top: 25px;
-  animation: fade-in 1s ease backwards;
+  animation: home-fade-in 1s ease backwards;
 }
 
 .homepage-container .content-container h1 {
@@ -74,8 +67,9 @@
 @media (min-width: 48rem) {
   .homepage-container {
     flex-direction: row;
-    align-items: flex-start;
-    padding: 50px;
+    align-items: center;
+    padding: 3rem;
+    padding-top: clamp(5rem, 9vh, 7rem);
   }
 
   .homepage-container .about-container {
@@ -90,6 +84,7 @@
 
   .homepage-container .content-container {
     flex: 2;
+    margin-top: 0;
   }
 
   .homepage-container .content-container h1,
@@ -98,32 +93,32 @@
   }
 }
 
-.content-container p {
+.homepage-container .content-container p {
   font-size: 18px;
   line-height: 1.6;
   margin-bottom: 20px;
   text-align: left;
 }
 
-.about-me a {
+.homepage-container .about-me a {
   color: #007bff;
   text-decoration: none;
 }
 
-.about-me a:hover {
+.homepage-container .about-me a:hover {
   text-decoration: underline;
 }
 
 /* The following animation was from https://codepen.io/jakejarvis/pen/pBZWZw */
-.wave {
-  animation-name: wave-animation;  /* Refers to the name of your @keyframes element below */
+.homepage-container .wave {
+  animation-name: home-wave-animation;  /* Refers to the name of your @keyframes element below */
   animation-duration: 2.5s;        /* Change to speed up or slow down */
   animation-iteration-count: infinite;  /* Never stop waving :) */
   transform-origin: 70% 70%;       /* Pivot around the bottom-left palm */
   display: inline-block;
 }
 
-@keyframes wave-animation {
+@keyframes home-wave-animation {
     0% { transform: rotate( 0.0deg) }
    10% { transform: rotate(14.0deg) }  /* The following five values can be played with to make the waving more or less extreme */
    20% { transform: rotate(-8.0deg) }
@@ -134,7 +129,7 @@
   100% { transform: rotate( 0.0deg) }
 }
 
-.rainbow-words {
+.homepage-container .rainbow-words {
   font-weight: 500;
   -webkit-text-stroke-width: 0.5px;
   -webkit-text-stroke-color: black;
@@ -142,11 +137,11 @@
   font-size: 1.05em;
 }
 
-.rainbow-letter.letter-0 { color: rgb(204, 0, 255); } /* Red */
-.rainbow-letter.letter-1 { color: red; } /* Red */
-.rainbow-letter.letter-2 { color: orange ; } /* Orange */
-.rainbow-letter.letter-3 { color: yellow; } /* Yellow */
-.rainbow-letter.letter-4 { color: green; } /* Green */
-.rainbow-letter.letter-5 { color: blue; } /* Blue */
-.rainbow-letter.letter-6 { color: rgb(140, 31, 218); } /* Indigo */
-.rainbow-letter.letter-7 { color: violet; } /* Violet */
+.homepage-container .rainbow-letter.letter-0 { color: rgb(204, 0, 255); } /* Red */
+.homepage-container .rainbow-letter.letter-1 { color: red; } /* Red */
+.homepage-container .rainbow-letter.letter-2 { color: orange ; } /* Orange */
+.homepage-container .rainbow-letter.letter-3 { color: yellow; } /* Yellow */
+.homepage-container .rainbow-letter.letter-4 { color: green; } /* Green */
+.homepage-container .rainbow-letter.letter-5 { color: blue; } /* Blue */
+.homepage-container .rainbow-letter.letter-6 { color: rgb(140, 31, 218); } /* Indigo */
+.homepage-container .rainbow-letter.letter-7 { color: violet; } /* Violet */

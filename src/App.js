@@ -12,6 +12,9 @@ function HeaderBar() {
           <Link to={`/about`}> About </Link>
         </li>
         <li>
+          <Link to={'/publications'}> Publications </Link>
+        </li>
+        <li>
           <Link to={'/recipes'}> Recipes </Link>
         </li>
         <li className='last-link'>

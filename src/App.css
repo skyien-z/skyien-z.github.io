@@ -54,3 +54,27 @@
   animation: fadeIn 0.8s ease-in-out;
   animation-fill-mode: both;
 }
+
+@media (max-width: 47.99rem) {
+  .header-bar {
+    padding: 0.5rem;
+  }
+
+  .header-bar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header-bar li a {
+    margin: 0;
+    padding: 0.5rem 0.65rem;
+    white-space: nowrap;
+  }
+
+  .header-bar .last-link {
+    margin-right: 0;
+  }
+}

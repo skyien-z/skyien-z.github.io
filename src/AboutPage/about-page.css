@@ -34,9 +34,11 @@
 }
 
 .about-png {
+    display: block;
     width: 450px;
     max-width: 100%;
     height: auto;
+    margin: 0 auto;
     border-radius: 10%;
     object-fit: contain;
 }
@@ -45,29 +47,49 @@
     color: blue;
 }
 
-.about-page-container .content-container {
-    margin-top: 50px;
-}
-
 .about-page-container .content-container h1 {
     font-size: 32px;
     font-weight: 500;
 }
 
+.about-page-container .content-container p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
 @media (min-width: 48rem) {
     .about-page-container {
-        flex-direction: row;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 6.25rem;
+        width: 100%;
+        max-width: 63.25rem;
         height: 80vh;
-        padding: 0 50px;
+        padding: 0 1.5rem;
     }
 
     .left-container {
-        flex: 1;
-        padding-right: 100px;
+        padding-right: 0;
     }
 
     .about-page-container .content-container {
-        flex: 2;
+        margin-top: 2rem;
+    }
+}
+
+@media (min-width: 80rem) {
+    .about-png {
+        width: 325px;
+    }
+    .about-page-container {
+        max-width: 69.5625rem;
+        grid-template-columns: 22rem minmax(0, 1fr);
+    }
+
+    .about-page-container .content-container {
+        margin-top: 3.5625rem;
     }
 }
 

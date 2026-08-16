@@ -104,3 +104,9 @@
         margin-left: 40px;
     }
 }
+
+@media (min-width: 80rem) {
+    .rec-page-container .content-container {
+        margin-top: 1.5625rem;
+    }
+}

@@ -4,6 +4,7 @@ import RecipesPage from './RecipesPage/recipes-page'
 import ContactPage from './ContactPage/contact-page';
 import ErrorPage from "./ErrorPage/error-page";
 import HomePage from "./HomePage/home-page"
+import PublicationsPage from "./PublicationsPage/publications-page"
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import reportWebVitals from './reportWebVitals';
@@ -33,6 +34,10 @@ const router = createHashRouter([
       {
         path: "recipes",
         element: <RecipesPage/>
+      },
+      {
+        path: "publications",
+        element: <PublicationsPage/>
       },
       {
         path: "contact",

@@ -1,0 +1,40 @@
+[
+    {
+        "title": "AI-Assisted Moot Courts: Simulating Justice-Specific Questioning in Oral Arguments",
+        "pdf": "http://arxiv.org/abs/2603.04718v1",
+        "authors": [
+            "Kylie Zhang",
+            "Nimra Nadeem",
+            "Lucia Zheng",
+            "Dominik Stammbach",
+            "Peter Henderson"
+        ],
+        "year": "2026",
+        "abstract": "In oral arguments, judges probe attorneys with questions about the factual record, legal claims, and the strength of their arguments. To prepare for this questioning, both law schools and practicing attorneys rely on moot courts: practice simulations of appellate hearings. Leveraging a dataset of U.S. Supreme Court oral argument transcripts, we examine whether AI models can effectively simulate justice-specific questioning for moot court-style training. Evaluating oral argument simulation is challenging because there is no single correct question for any given turn. Instead, effective questioning should reflect a combination of desirable qualities, such as anticipating substantive legal issues, detecting logical weaknesses, and maintaining an appropriately adversarial tone. We introduce a two-layer evaluation framework that assesses both the realism and pedagogical usefulness of simulated questions using complementary proxy metrics. We construct and evaluate both prompt-based and agentic oral argument simulators. We find that simulated questions are often perceived as realistic by human annotators and achieve high recall of ground truth substantive legal issues. However, models still face substantial shortcomings, including low diversity in question types and sycophancy. Importantly, these shortcomings would remain undetected under naive evaluation approaches.",
+        "published": "2026-03-05T01:45:28Z",
+        "updated": "2026-03-05T01:45:28Z",
+        "publication_venue": "5th ACM Symposium on Computer Science and Law (CS&Law 2026)",
+        "code": "https://github.com/princeton-polaris-lab/ai-assisted-moot-courts",
+        "site": "https://princeton-polaris-lab.github.io/oral-args-webpage/"
+    },
+    {
+        "title": "Legal Retrieval for Public Defenders",
+        "pdf": "http://arxiv.org/abs/2601.14348v4",
+        "authors": [
+            "Dominik Stammbach",
+            "Kylie Zhang",
+            "Patty Liu",
+            "Nimra Nadeem",
+            "Inyoung Cheong",
+            "Lucia Zheng",
+            "Peter Henderson"
+        ],
+        "year": "2026",
+        "abstract": "AI tools are suggested as solutions to assist public agencies with heavy workloads. In public defense -- where a constitutional right to counsel meets the complexities of law, overwhelming caseloads, and constrained resources -- practitioners face especially taxing conditions. Yet, there is little evidence of how AI could meaningfully support defenders' day-to-day work. In partnership with the New Jersey Office of the Public Defender, we develop the NJ BriefBank, a retrieval tool which surfaces relevant appellate briefs to streamline legal research and writing. We show that existing retrieval benchmarks fail to transfer to real public defense research, however adding domain knowledge improves retrieval quality. This includes query expansion with legal reasoning, domain-specific data and curated synthetic examples. To facilitate further research, we release a taxonomy of realistic defender search queries and a manually annotated evaluation dataset for public defense retrieval. This benchmark is highly correlated with a proprietary retrieval dataset annotated by experienced public defenders. Our work improves on the status quo of realistic legal retrieval benchmarking and illustrates one approach to applying AI in a real-world public interest setting.",
+        "published": "2026-01-20T17:08:34Z",
+        "updated": "2026-08-07T17:54:31Z",
+        "publication_venue": "Transactions on Machine Learning Research, 2026",
+        "code": "",
+        "site": "https://blog.citp.princeton.edu/2026/07/08/princetons-citp-and-the-nj-office-of-the-public-defender-launch-an-ai-powered-resource-library/"
+    }
+]
