@@ -28,24 +28,24 @@ function AboutPage() {
                 <br/>
                 <p> 
                     My friends say my personality can be boiled down to ice cream, hopping around places, and Taylor Swift. 
-                    I research AI policy and multi-agent systems in <NewTabLink href='https://citp.princeton.edu/' linkedText='CITP'/> at Princeton, 
+                    I research AI policy and cooperative multi-agent dynamics in <NewTabLink href='https://citp.princeton.edu/' linkedText='CITP'/> at Princeton, 
                     where I'm very lucky to be advised by <NewTabLink href='https://www.peterhenderson.co/' linkedText='Peter Henderson'/>.
                 </p>
                 <p>
-                    In the past, I've run a <NewTabLink 
-                                                href='https://sigpolicy.acm.illinois.edu/' 
-                                                linkedText='special interest group'
-                                                /> for 
-                    policy and ethics in UIUC's ACM chapter; we were incredibly fortunate to be coached by <NewTabLink 
+                    In the past, I've run a special interest group for policy and ethics in UIUC's ACM chapter; we did <NewTabLink href='https://siebelschool.illinois.edu/news/excellence-in-cyber-912-strategy-challenge-proves-cs-relevancy-by-solving-global-cybersecurity-issues' linkedText='cyber policy competitions'/> and were incredibly fortunate to be coached by <NewTabLink 
                         href='https://cs.illinois.edu/about/people/faculty/rcunnin2' 
                         linkedText='Ryan Cunningham'
                     />. This website was made at the recommendation of <NewTabLink href='https://waf.cs.illinois.edu/' linkedText='Wade Fagen-Ulmschneider'/>, 
                     who taught me about governance. 
                 </p>
+                <p>I program in Python, Java, C++, JS, C, and MATLAB. I spent a summer making a 
+                    file interface for <NewTabLink href='https://www.mathworks.com/matlabcentral/profile/authors/140947' 
+                    linkedText='Ned Gulley'/> at MathWorks. I spent another summer making a resource reservation system
+                    for <NewTabLink href='https://www.linkedin.com/in/willyi/' linkedText='Will Yi'/> at Cisco Meraki.</p>
                 <p>
                     I have also researched the cultural and religious aspects of sexuality under <NewTabLink 
                     href='https://history.illinois.edu/directory/profile/chettiar' linkedText='Teri Chettiar'/>.
-                     I'm fascinated by how incentive systems shape when numbers scale.
+                     I'm fascinated by how incentive systems shape when numbers scale up.
                 </p>
             </div>
         </div>

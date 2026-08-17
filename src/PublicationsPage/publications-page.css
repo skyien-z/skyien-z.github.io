@@ -1,5 +1,5 @@
 .publications-page {
-    max-width: 75rem;
+    max-width: 83rem;
     margin: 0 auto;
     padding: 1rem;
     padding-top: clamp(2rem, 5vh, 4rem);
@@ -80,13 +80,20 @@
 }
 
 .publications-page .publication-text-listing {
-    max-width: 80%;
+    max-width: calc(100% - 6rem);
 }
 
-.publications-page .publication-text-listing .abstract-paragraph {
-    padding: 0;
-    background-color: rgb(203 230 199 / 50%);
-    border-radius: 0.5rem;
+.publications-page .publication-links {
+    margin: 1em 0;
+}
+
+.publications-page .publication-links p {
+    margin: 0.35em 0;
+}
+
+.publications-page .publication-links a {
+    color: blue;
+    text-underline-offset: 0.2em;
 }
 
 .publications-page .shooting-star-button {
