@@ -66,6 +66,22 @@
     }
 }
 
+/* Use the same unshifted, proportional two-column layout as the other pages
+   through laptop-sized viewports. */
+@media (min-width: 48rem) and (max-width: 109.99rem) {
+    .publications-page .publications-layout {
+        grid-template-columns: minmax(12rem, 1fr) minmax(0, 4fr);
+    }
+
+    .publications-page .publications-photo {
+        width: 100%;
+        max-width: 22rem;
+        height: auto;
+        margin: 6rem auto 0;
+        transform: none;
+    }
+}
+
 .publications-page .publication-card {
     display: flex;
     flex-direction: row;

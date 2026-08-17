@@ -50,7 +50,7 @@ function BulletAboutProfile() {
         <div className='about-container'>
             <img className='profile-img' alt='hello!' src={require('../resources/img/profile_pic.JPG')}></img>
             <h1> Kylie Zhang </h1>
-            <h2> Ph.D. in CS, Princeton </h2>
+            <h2> M.S.E. & Ph.D. in CS, Princeton </h2>
             <h2> B.S. in CS, UIUC </h2>
         </div>
     )
