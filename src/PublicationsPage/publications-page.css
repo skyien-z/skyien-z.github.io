@@ -91,6 +91,7 @@
 
 .publications-page .publication-card .abstract-expansion-button {
     position: relative;
+    width: 0.8rem;
     box-shadow: 0px 0px 1px 1px rgba(0, 0, 0, 0.3);
     border-radius: 20px;
 }
@@ -138,7 +139,7 @@
     z-index: 1;
     font-size: 3.25rem;
     line-height: 1;
-    color: #26211d;
+    color: rgb(0, 0, 178);
 }
 
 .publications-page .shooting-star-tail {
@@ -163,13 +164,13 @@
 @keyframes publication-star-spin {
     0% {
         left: 0;
-        color: red;
+        color: blue;
         transform: rotate(0deg);
     }
 
-    25% { color: orange; }
-    50% { color: yellow; }
-    75% { color: green; }
+    25% { color: rgb(130, 45, 221); }
+    50% { color: yellowgreen; }
+    75% { color: orange; }
     100% {
         left: 35%;
         color: blue;
