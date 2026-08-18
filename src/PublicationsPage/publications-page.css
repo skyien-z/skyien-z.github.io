@@ -139,7 +139,7 @@
     z-index: 1;
     font-size: 3.25rem;
     line-height: 1;
-    color: rgb(0, 0, 178);
+    color: blue;
 }
 
 .publications-page .shooting-star-tail {
@@ -168,12 +168,9 @@
         transform: rotate(0deg);
     }
 
-    25% { color: rgb(130, 45, 221); }
-    50% { color: yellowgreen; }
-    75% { color: orange; }
     100% {
-        left: 35%;
+        left: 30%;
         color: blue;
-        transform: rotate(360deg);
+        transform: rotate(290deg);
     }
 }
