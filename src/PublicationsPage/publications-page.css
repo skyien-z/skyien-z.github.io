@@ -171,6 +171,6 @@
     100% {
         left: 30%;
         color: blue;
-        transform: rotate(290deg);
+        transform: rotate(360deg);
     }
 }

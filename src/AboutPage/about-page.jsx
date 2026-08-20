@@ -28,7 +28,7 @@ function AboutPage() {
                 <br/>
                 <p> 
                     My friends say my personality can be boiled down to ice cream, hopping around places, and Taylor Swift. 
-                    I research AI policy and cooperative multi-agent dynamics in <NewTabLink href='https://citp.princeton.edu/' linkedText='CITP'/> at Princeton, 
+                    I research legal AI and cooperative multi-agent dynamics in <NewTabLink href='https://citp.princeton.edu/' linkedText='CITP'/> at Princeton, 
                     where I'm very lucky to be advised by <NewTabLink href='https://www.peterhenderson.co/' linkedText='Peter Henderson'/>.
                 </p>
                 <p>
