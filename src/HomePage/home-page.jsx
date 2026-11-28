@@ -48,7 +48,7 @@ function ColorfulConfettiWords({words}) {
 function BulletAboutProfile() {
     return (
         <div className='about-container'>
-            <img className='profile-img' alt='hello!' src={require('../resources/img/profile_pic.JPG')}></img>
+            <img className='profile-img' alt='hello!' src={require('../resources/img/profile_pic.webp')} width={600} height={400} decoding="async" />
             <h1> Kylie Zhang </h1>
             <h2> M.S.E. & Ph.D. in CS, Princeton </h2>
             <h2> B.S. in CS, UIUC </h2>

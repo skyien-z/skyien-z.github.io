@@ -35,8 +35,11 @@ export default function Publications() {
                 <aside className="publications-photo-column">
                     <img
                         className="publications-photo"
-                        src={require('../resources/img/publications_photo.png')}
+                        src={require('../resources/img/publications_photo.webp')}
                         alt="Publications page portrait"
+                        width={1040}
+                        height={1382}
+                        decoding="async"
                     />
                 </aside>
                 <div className="publications-content">

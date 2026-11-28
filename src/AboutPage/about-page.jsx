@@ -21,7 +21,7 @@ function AboutPage() {
                     ☀️
                 </span>
                 <span className="right-side-clouds"> 🌤️⛅☁️ </span>
-                <img className='about-png' alt='me looking up' src={require('../resources/img/about-page.png')}/>
+                <img className='about-png' alt='me looking up' src={require('../resources/img/about-page.webp')} width={924} height={1384} decoding="async" />
             </div>
             <div className='content-container'>
             <h1> About Me </h1>

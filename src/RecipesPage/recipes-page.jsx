@@ -9,7 +9,7 @@ function BlogPage() {
                     I like experimenting with baking in my free time. Here are a few of my favorite college recipes -- enjoy!
                 </p>
                 <img className='cake-png' alt="A chocolate cake with whipped cream and a chocolate ganache drizzle positioned above
-                a wood table. Empty mixing bowls are positioned in the background." src={require('../resources/img/cakes.png')}/>
+                a wood table. Empty mixing bowls are positioned in the background." src={require('../resources/img/cakes.webp')} width={1018} height={982} decoding="async" />
             </div>
             <div className='content-container'>
                 <h2> Caramelized Onion Brownies </h2>
