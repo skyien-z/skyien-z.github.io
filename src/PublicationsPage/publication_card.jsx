@@ -26,7 +26,7 @@ export default function PublicationCard( {publication} ) {
                             <p><strong style={{ fontWeight: '600' }}>Tldr: </strong>{publication.shortened_abstract}</p>
                         )}
                         {publication.site && (
-                            <p><strong style={{ fontWeight: '600' }}>Site</strong>: <NewTabLink href={publication.site} linkedText={publication.site}/></p>
+                            <p><strong style={{ fontWeight: '600' }}>Blog:</strong> <NewTabLink href={publication.site} linkedText={publication.site}/></p>
                         )}
                         {publication.code && (
                             <p><strong style={{ fontWeight: '600' }}>Code: </strong><NewTabLink href={publication.code} linkedText={publication.code}/></p>

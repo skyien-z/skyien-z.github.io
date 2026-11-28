@@ -45,7 +45,7 @@ function AboutPage() {
                 <p>
                     I have also researched the cultural and religious aspects of sexuality under <NewTabLink 
                     href='https://history.illinois.edu/directory/profile/chettiar' linkedText='Teri Chettiar'/>.
-                     I'm fascinated by how incentive systems shape when numbers scale up.
+                     I'm fascinated by how incentive systems shape when people scale.
                 </p>
             </div>
         </div>
