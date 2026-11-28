@@ -32,7 +32,7 @@ export default function Publications() {
     return (
         <div className="publications-page">
             <div className="publications-layout">
-                <aside className="publications-photo-column">
+                <figure className="publications-photo-column">
                     <img
                         className="publications-photo"
                         src={require('../resources/img/publications_photo.webp')}
@@ -41,7 +41,10 @@ export default function Publications() {
                         height={1382}
                         decoding="async"
                     />
-                </aside>
+                    <figcaption className="publications-star-note">
+                        Blue stars link to arXiv!
+                    </figcaption>
+                </figure>
                 <div className="publications-content">
                     <h1>Publications</h1>
                     {publications.map((yearToPublication, index) => (

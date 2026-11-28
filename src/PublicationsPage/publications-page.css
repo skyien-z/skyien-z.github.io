@@ -12,12 +12,14 @@
 }
 
 .publications-page .publications-photo-column {
+    width: min(100%, 22rem);
+    margin: 0 auto;
     text-align: center;
 }
 
 .publications-page .publications-photo {
     display: block;
-    width: min(100%, 22rem);
+    width: 100%;
     height: auto;
     margin: 0 auto;
     border-radius: 10%;
@@ -33,6 +35,13 @@
 
 .publications-page h3 {
   font-weight: 600;
+}
+
+.publications-page .publications-star-note {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
 }
 
 .publications-page .year-publications-category {
@@ -58,10 +67,8 @@
         gap: 2rem;
     }
 
-    .publications-page .publications-photo {
-        width: auto;
-        height: 40vh;
-        max-width: none;
+    .publications-page .publications-photo-column {
+        width: calc(40vh * 1040 / 1382);
         transform: translate(-20vh, 10vh);
     }
 }
@@ -73,10 +80,9 @@
         grid-template-columns: minmax(12rem, 1fr) minmax(0, 4fr);
     }
 
-    .publications-page .publications-photo {
+    .publications-page .publications-photo-column {
         width: 100%;
         max-width: 22rem;
-        height: auto;
         margin: 6rem auto 0;
         transform: none;
     }
